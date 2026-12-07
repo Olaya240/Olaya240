@@ -1,4 +1,3 @@
-# Olaya Chouay
 
 <p align="center">
   <strong>Software Engineering Student&nbsp; · &nbsp;Aspiring AI Engineer&nbsp; · &nbsp;Full-Stack Developer</strong>
